@@ -1,6 +1,6 @@
 # Hyrax Lessons and Training Materials
 
-This collection of notebooks and examples demonstrates how to use Hyrax, specifically using the [hyrax_seldon](https://github.com/lincc-frameworks/hyrax_seldon) integration to run data through the [SELDON](https://github.com/skai-institute/seldon) Hyrax.
+This collection of notebooks and examples demonstrates how to use Hyrax, specifically using the [hyrax_seldon](https://github.com/lincc-frameworks/hyrax_seldon) integration to run data through the [SELDON](https://github.com/skai-institute/seldon) with Hyrax.
 
 ## Running the Notebooks
 
