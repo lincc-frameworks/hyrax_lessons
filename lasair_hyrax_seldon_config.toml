@@ -19,6 +19,9 @@ post_filter = "hyrax_alerts.example_functions.example_post_filter"
 #####################
 # Hyrax configuration
 #####################
+[general]
+distributed = false
+
 [data_request.infer_stream.data]
 dataset_class = "hyrax_seldon.consumers.lasair_seldon_consumer.LasairSeldonConsumer"
 
@@ -43,6 +46,8 @@ mjd_field_name = "diaForcedSource_midpointMjdTai"
 flux_field_name = "diaForcedSource_psfFlux"
 flux_err_field_name = "diaForcedSource_psfFluxErr"
 phot_flag_field_name = "diaForcedSource_photFlag"
+# Uncomment this if you get a compilation error when running
+# compile = false
 
 [infer_stream]
 model_weights_file = "./seldon_model/epoch=1086-val_loss=1.18.ckpt"
